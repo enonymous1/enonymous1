@@ -87,23 +87,23 @@ More, in the same spirit: **[photo-stitcher](https://github.com/enonymous1/photo
 
 
 <!--START_SECTION:stats-->
-As of Nov 25, 2026: **100 public repos counted** (3 forks excluded) · **14,256,021 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
+As of Nov 26, 2026: **100 public repos counted** (3 forks excluded) · **14,530,431 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
 
 ```
-▁▂▆█▇█▃▂▂▁▄▅▂▁▂▂▄▂▂▁▂▃▃▂▂▃▂▁▂▁
-Oct 27 - Nov 25, 2026 · 295 public events · busiest day Nov 01 (39)
+▁▅█▇█▃▂▂▁▄▅▂▁▂▂▄▂▂▁▂▃▃▂▂▃▂▁▂▂▁
+Oct 28 - Nov 26, 2026 · 297 public events · busiest day Nov 01 (39)
 ```
 
 #### Top languages
 
 ```
-Python      █████████            45.6%  6,501,498 bytes · 52 repos
-JavaScript  ████                 21.2%  3,021,676 bytes · 28 repos
-HTML        ████                 19.6%  2,796,226 bytes · 42 repos
-Kotlin      █                     3.9%  554,218 bytes · 14 repos
+Python      █████████            46.0%  6,682,400 bytes · 52 repos
+JavaScript  ████                 21.4%  3,110,124 bytes · 29 repos
+HTML        ████                 19.1%  2,776,892 bytes · 42 repos
+Kotlin      █                     3.8%  554,218 bytes · 14 repos
 GDScript    █                     2.0%  288,572 bytes · 3 repos
+CSS         █                     1.7%  252,221 bytes · 31 repos
 PowerShell  █                     1.6%  230,632 bytes · 4 repos
-CSS         █                     1.6%  227,827 bytes · 29 repos
 TypeScript  █                     1.5%  218,298 bytes · 5 repos
 Swift       █                     1.1%  157,555 bytes · 5 repos
 C#          █                     0.9%  124,239 bytes · 3 repos
@@ -124,11 +124,11 @@ Beyond code, I maintain a home server environment running **Unraid** and **Docke
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
+- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Nov 25, 2026
+- 📦 Pushed to [`enonymous1/whenwhere-biz-coming-soon`](https://github.com/enonymous1/whenwhere-biz-coming-soon) on `main` — Nov 25, 2026
+- 🚀 Released [`v0.5.25`](https://github.com/enonymous1/voice-generator/releases/tag/v0.5.25) in [`enonymous1/voice-generator`](https://github.com/enonymous1/voice-generator) — Nov 25, 2026
+- 🚀 Released [`v0.5.24`](https://github.com/enonymous1/voice-generator/releases/tag/v0.5.24) in [`enonymous1/voice-generator`](https://github.com/enonymous1/voice-generator) — Nov 25, 2026
 - 📦 Pushed to [`enonymous1/achievement-trackers`](https://github.com/enonymous1/achievement-trackers) on `main` — Nov 24, 2026
-- 📦 Pushed to [`enonymous1/whenwhere-biz-coming-soon`](https://github.com/enonymous1/whenwhere-biz-coming-soon) on `main` — Nov 22, 2026
-- 📦 Pushed to [`enonymous1/whenwhere-biz-main-site`](https://github.com/enonymous1/whenwhere-biz-main-site) on `main` — Nov 21, 2026
-- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Nov 20, 2026
-- 📦 Pushed to [`enonymous1/whenwhere-drone-light-shows`](https://github.com/enonymous1/whenwhere-drone-light-shows) on `main` — Nov 20, 2026
 <!--END_SECTION:activity-->
 
 ---
