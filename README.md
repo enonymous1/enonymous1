@@ -87,25 +87,25 @@ More, in the same spirit: **[photo-stitcher](https://github.com/enonymous1/photo
 
 
 <!--START_SECTION:stats-->
-As of Nov 28, 2026: **101 public repos counted** (3 forks excluded) · **14,849,345 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
+As of Nov 29, 2026: **102 public repos counted** (3 forks excluded) · **15,307,329 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
 
 ```
-▆▇█▃▂▂▁▄▅▂▁▂▂▄▂▂▁▂▃▃▂▂▃▂▁▂▄▄▂▁
-Oct 30 - Nov 28, 2026 · 296 public events · busiest day Nov 01 (39)
+▇█▃▂▂▁▄▅▂▁▂▂▄▂▂▁▂▃▃▂▂▃▂▁▂▄▅▂▂▁
+Oct 31 - Nov 29, 2026 · 284 public events · busiest day Nov 01 (39)
 ```
 
 #### Top languages
 
 ```
-Python      █████████            45.4%  6,745,806 bytes · 53 repos
-JavaScript  ████                 22.3%  3,318,361 bytes · 30 repos
-HTML        ████                 18.9%  2,811,878 bytes · 43 repos
-Kotlin      █                     3.7%  554,218 bytes · 14 repos
+Python      █████████            44.3%  6,783,171 bytes · 53 repos
+JavaScript  ████                 21.4%  3,276,515 bytes · 30 repos
+HTML        ████                 18.6%  2,849,810 bytes · 44 repos
+TypeScript  █                     4.1%  625,625 bytes · 7 repos
+Kotlin      █                     3.6%  554,218 bytes · 14 repos
 GDScript    █                     1.9%  288,572 bytes · 3 repos
-CSS         █                     1.8%  264,506 bytes · 31 repos
-PowerShell  █                     1.6%  230,632 bytes · 4 repos
-TypeScript  █                     1.5%  218,298 bytes · 5 repos
-Swift       █                     1.1%  157,555 bytes · 5 repos
+CSS         █                     1.8%  281,712 bytes · 32 repos
+PowerShell  █                     1.5%  230,632 bytes · 4 repos
+Swift       █                     1.0%  157,555 bytes · 5 repos
 C#          █                     0.8%  124,239 bytes · 3 repos
 Other       █                     0.9%  135,280 bytes · 12 repos
 ```
@@ -124,11 +124,11 @@ Beyond code, I maintain a home server environment running **Unraid** and **Docke
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-- 📦 Pushed to [`enonymous1/whenwhere-biz-coming-soon`](https://github.com/enonymous1/whenwhere-biz-coming-soon) on `main` — Nov 26, 2026
+- 📦 Pushed to [`enonymous1/whenwhere-drone-light-shows`](https://github.com/enonymous1/whenwhere-drone-light-shows) on `main` — Nov 29, 2026
 - 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Nov 27, 2026
-- 📦 Pushed to [`enonymous1/whenwhere-drone-light-shows`](https://github.com/enonymous1/whenwhere-drone-light-shows) on `main` — Nov 26, 2026
+- 📦 Pushed to [`enonymous1/vcard-workbench`](https://github.com/enonymous1/vcard-workbench) on `main` — Nov 28, 2026
+- 📦 Pushed to [`enonymous1/whenwhere-biz-coming-soon`](https://github.com/enonymous1/whenwhere-biz-coming-soon) on `main` — Nov 26, 2026
 - 📦 Pushed to [`enonymous1/whenwhere-biz-main-site`](https://github.com/enonymous1/whenwhere-biz-main-site) on `main` — Nov 26, 2026
-- 📦 Pushed to [`enonymous1/voice-generator`](https://github.com/enonymous1/voice-generator) on `main` — Nov 25, 2026
 <!--END_SECTION:activity-->
 
 ---
