@@ -87,27 +87,27 @@ More, in the same spirit: **[photo-stitcher](https://github.com/enonymous1/photo
 
 
 <!--START_SECTION:stats-->
-As of Nov 30, 2026: **103 public repos counted** (3 forks excluded) · **15,613,115 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
+As of Dec 01, 2026: **103 public repos counted** (3 forks excluded) · **16,367,555 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
 
 ```
-█▃▂▂▁▄▅▂▁▂▂▄▂▂▁▂▃▃▂▂▃▂▁▂▄▅▃▄▂▁
-Nov 01 - Nov 30, 2026 · 273 public events · busiest day Nov 01 (39)
+▄▃▂▂▆▇▂▁▂▂▆▂▃▂▂▄▄▃▃▄▂▁▃▆▇▅█▅▅▃
+Nov 02 - Dec 01, 2026 · 264 public events · busiest day Nov 28 (23)
 ```
 
 #### Top languages
 
 ```
-Python      █████████            44.6%  6,970,068 bytes · 53 repos
-JavaScript  ████                 21.3%  3,324,786 bytes · 32 repos
-HTML        ████                 18.6%  2,909,796 bytes · 45 repos
-TypeScript  █                     4.0%  628,178 bytes · 7 repos
-Kotlin      █                     3.5%  554,218 bytes · 14 repos
-CSS         █                     1.9%  289,791 bytes · 32 repos
+Python      █████████            43.2%  7,071,915 bytes · 54 repos
+JavaScript  ████                 21.7%  3,554,756 bytes · 33 repos
+HTML        ████                 18.4%  3,005,823 bytes · 45 repos
+TypeScript  █                     5.6%  924,074 bytes · 8 repos
+Kotlin      █                     3.4%  554,218 bytes · 14 repos
+CSS         █                     2.0%  320,491 bytes · 33 repos
 GDScript    █                     1.8%  288,572 bytes · 3 repos
-PowerShell  █                     1.5%  230,632 bytes · 4 repos
+PowerShell  █                     1.4%  230,632 bytes · 4 repos
 Swift       █                     1.0%  157,555 bytes · 5 repos
 C#          █                     0.8%  124,239 bytes · 3 repos
-Other       █                     0.9%  135,280 bytes · 12 repos
+Other       █                     0.8%  135,280 bytes · 12 repos
 ```
 <!--END_SECTION:stats-->
 
@@ -124,11 +124,11 @@ Beyond code, I maintain a home server environment running **Unraid** and **Docke
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-- 📦 Pushed to [`enonymous1/whenwhere-drone-light-shows`](https://github.com/enonymous1/whenwhere-drone-light-shows) on `main` — Nov 28, 2026
-- 📦 Pushed to [`enonymous1/workspace-monitor`](https://github.com/enonymous1/workspace-monitor) on `main` — Nov 29, 2026
-- 📦 Pushed to [`enonymous1/sheetcounter`](https://github.com/enonymous1/sheetcounter) on `main` — Nov 28, 2026
-- 🌱 Created branch `main` in [`enonymous1/sheetcounter`](https://github.com/enonymous1/sheetcounter) — Nov 28, 2026
-- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Nov 27, 2026
+- 📦 Pushed to [`enonymous1/product-lookup-poc`](https://github.com/enonymous1/product-lookup-poc) on `main` — Nov 30, 2026
+- 📦 Pushed to [`enonymous1/whenwhere-biz-main-site`](https://github.com/enonymous1/whenwhere-biz-main-site) on `main` — Dec 01, 2026
+- 📦 Pushed to [`enonymous1/gh-actions`](https://github.com/enonymous1/gh-actions) on `main` — Dec 01, 2026
+- 📦 Pushed to [`enonymous1/workspace-monitor`](https://github.com/enonymous1/workspace-monitor) on `main` — Dec 01, 2026
+- 📦 Pushed to [`enonymous1/whenwhere-drone-light-shows`](https://github.com/enonymous1/whenwhere-drone-light-shows) on `main` — Nov 30, 2026
 <!--END_SECTION:activity-->
 
 ---
