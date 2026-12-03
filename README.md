@@ -87,22 +87,22 @@ More, in the same spirit: **[photo-stitcher](https://github.com/enonymous1/photo
 
 
 <!--START_SECTION:stats-->
-As of Dec 01, 2026: **103 public repos counted** (3 forks excluded) · **16,367,555 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
+As of Dec 03, 2026: **103 public repos counted** (3 forks excluded) · **16,450,535 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
 
 ```
-▄▃▂▂▆▇▂▁▂▂▆▂▃▂▂▄▄▃▃▄▂▁▃▆▇▅█▅▅▃
-Nov 02 - Dec 01, 2026 · 264 public events · busiest day Nov 28 (23)
+▂▂▆▇▂▁▂▂▆▂▃▂▂▄▄▃▃▄▂▁▃▆▇▅█▅▅▅▂▁
+Nov 04 - Dec 03, 2026 · 255 public events · busiest day Nov 28 (23)
 ```
 
 #### Top languages
 
 ```
-Python      █████████            43.2%  7,071,915 bytes · 54 repos
-JavaScript  ████                 21.7%  3,554,756 bytes · 33 repos
-HTML        ████                 18.4%  3,005,823 bytes · 45 repos
-TypeScript  █                     5.6%  924,074 bytes · 8 repos
+Python      █████████            43.2%  7,109,674 bytes · 54 repos
+JavaScript  ████                 21.6%  3,558,021 bytes · 33 repos
+HTML        ████                 18.5%  3,038,034 bytes · 45 repos
+TypeScript  █                     5.6%  925,595 bytes · 8 repos
 Kotlin      █                     3.4%  554,218 bytes · 14 repos
-CSS         █                     2.0%  320,491 bytes · 33 repos
+CSS         █                     2.0%  328,715 bytes · 33 repos
 GDScript    █                     1.8%  288,572 bytes · 3 repos
 PowerShell  █                     1.4%  230,632 bytes · 4 repos
 Swift       █                     1.0%  157,555 bytes · 5 repos
@@ -124,11 +124,11 @@ Beyond code, I maintain a home server environment running **Unraid** and **Docke
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-- 📦 Pushed to [`enonymous1/product-lookup-poc`](https://github.com/enonymous1/product-lookup-poc) on `main` — Nov 30, 2026
 - 📦 Pushed to [`enonymous1/whenwhere-biz-main-site`](https://github.com/enonymous1/whenwhere-biz-main-site) on `main` — Dec 01, 2026
+- 📦 Pushed to [`enonymous1/workspace-monitor`](https://github.com/enonymous1/workspace-monitor) on `main` — Dec 02, 2026
+- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Dec 02, 2026
+- 📦 Pushed to [`enonymous1/product-lookup-poc`](https://github.com/enonymous1/product-lookup-poc) on `main` — Dec 01, 2026
 - 📦 Pushed to [`enonymous1/gh-actions`](https://github.com/enonymous1/gh-actions) on `main` — Dec 01, 2026
-- 📦 Pushed to [`enonymous1/workspace-monitor`](https://github.com/enonymous1/workspace-monitor) on `main` — Dec 01, 2026
-- 📦 Pushed to [`enonymous1/whenwhere-drone-light-shows`](https://github.com/enonymous1/whenwhere-drone-light-shows) on `main` — Nov 30, 2026
 <!--END_SECTION:activity-->
 
 ---
