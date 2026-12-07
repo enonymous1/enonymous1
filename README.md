@@ -87,26 +87,26 @@ More, in the same spirit: **[photo-stitcher](https://github.com/enonymous1/photo
 
 
 <!--START_SECTION:stats-->
-As of Dec 06, 2026: **103 public repos counted** (3 forks excluded) · **16,522,756 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
+As of Dec 07, 2026: **103 public repos counted** (3 forks excluded) · **16,695,836 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
 
 ```
-▇▂▁▂▂▆▂▃▂▂▄▄▃▃▄▂▁▃▆▇▅█▅▅▅▄▃▂▁▃
-Nov 07 - Dec 06, 2026 · 256 public events · busiest day Nov 28 (23)
+▂▁▂▂▆▂▃▂▂▄▄▃▃▄▂▁▃▆▇▅█▅▅▅▄▃▂▁▄▃
+Nov 08 - Dec 07, 2026 · 245 public events · busiest day Nov 28 (23)
 ```
 
 #### Top languages
 
 ```
-Python      █████████            43.2%  7,140,700 bytes · 54 repos
-JavaScript  ████                 21.6%  3,571,650 bytes · 34 repos
-HTML        ████                 18.5%  3,064,347 bytes · 45 repos
-TypeScript  █                     5.6%  925,595 bytes · 8 repos
-Kotlin      █                     3.4%  554,218 bytes · 14 repos
-CSS         █                     2.0%  329,968 bytes · 33 repos
+Python      █████████            43.7%  7,294,670 bytes · 54 repos
+JavaScript  ████                 21.5%  3,583,540 bytes · 34 repos
+HTML        ████                 18.4%  3,066,710 bytes · 45 repos
+TypeScript  █                     5.5%  925,595 bytes · 8 repos
+Kotlin      █                     3.3%  554,218 bytes · 14 repos
+CSS         █                     2.0%  334,825 bytes · 33 repos
 GDScript    █                     1.7%  288,572 bytes · 3 repos
 PowerShell  █                     1.4%  230,632 bytes · 4 repos
-Swift       █                     1.0%  157,555 bytes · 5 repos
-C#          █                     0.8%  124,239 bytes · 3 repos
+Swift       █                     0.9%  157,555 bytes · 5 repos
+C#          █                     0.7%  124,239 bytes · 3 repos
 Other       █                     0.8%  135,280 bytes · 12 repos
 ```
 <!--END_SECTION:stats-->
@@ -124,11 +124,11 @@ Beyond code, I maintain a home server environment running **Unraid** and **Docke
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-- 🔀 Closed PR [a pull request](https://github.com/enonymous1/cs-word-histogram) in [`enonymous1/cs-word-histogram`](https://github.com/enonymous1/cs-word-histogram) — Dec 06, 2026
-- 💬 Commented on [Bump xunit from 2.9.2 to 2.9.3](https://github.com/enonymous1/cs-word-histogram/pull/4#issuecomment-7456322275) in [`enonymous1/cs-word-histogram`](https://github.com/enonymous1/cs-word-histogram) — Dec 06, 2026
-- 🔀 Closed PR [a pull request](https://github.com/enonymous1/cs-word-histogram) in [`enonymous1/cs-word-histogram`](https://github.com/enonymous1/cs-word-histogram) — Dec 06, 2026
-- 💬 Commented on [Bump actions/setup-dotnet from 4 to 6](https://github.com/enonymous1/cs-word-histogram/pull/2#issuecomment-7456321728) in [`enonymous1/cs-word-histogram`](https://github.com/enonymous1/cs-word-histogram) — Dec 06, 2026
-- 💬 Commented on [Bump actions/checkout from 4 to 7](https://github.com/enonymous1/cs-word-histogram/pull/1#issuecomment-7456321152) in [`enonymous1/cs-word-histogram`](https://github.com/enonymous1/cs-word-histogram) — Dec 06, 2026
+- 📦 Pushed to [`enonymous1/video-optimizer-suite`](https://github.com/enonymous1/video-optimizer-suite) on `main` — Dec 07, 2026
+- 📦 Pushed to [`enonymous1/openscad-toolkit`](https://github.com/enonymous1/openscad-toolkit) on `main` — Dec 07, 2026
+- 📦 Pushed to [`enonymous1/whenwhere-biz-coming-soon`](https://github.com/enonymous1/whenwhere-biz-coming-soon) on `main` — Dec 07, 2026
+- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Dec 07, 2026
+- 📦 Pushed to [`enonymous1/console-blackjack`](https://github.com/enonymous1/console-blackjack) on `main` — Dec 07, 2026
 <!--END_SECTION:activity-->
 
 ---
