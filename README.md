@@ -87,27 +87,27 @@ More, in the same spirit: **[photo-stitcher](https://github.com/enonymous1/photo
 
 
 <!--START_SECTION:stats-->
-As of Dec 08, 2026: **105 public repos counted** (3 forks excluded) · **17,296,954 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
+As of Dec 09, 2026: **105 public repos counted** (3 forks excluded) · **17,348,767 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
 
 ```
-▁▂▂▆▂▃▂▂▄▄▃▃▄▂▁▃▆▇▅█▅▅▅▄▃▂▁▄▆▁
-Nov 09 - Dec 08, 2026 · 253 public events · busiest day Nov 28 (23)
+▂▂▆▂▂▂▂▄▄▂▃▄▂▁▃▆▇▅█▅▅▅▄▃▂▁▄▆█▂
+Nov 10 - Dec 09, 2026 · 281 public events · busiest day Dec 08 (24)
 ```
 
 #### Top languages
 
 ```
-Python      █████████            44.1%  7,634,398 bytes · 56 repos
-JavaScript  ████                 20.9%  3,615,068 bytes · 36 repos
+Python      █████████            44.2%  7,665,865 bytes · 56 repos
+JavaScript  ████                 20.8%  3,615,068 bytes · 36 repos
 HTML        ████                 18.5%  3,201,226 bytes · 47 repos
-TypeScript  █                     5.4%  927,278 bytes · 8 repos
+TypeScript  █                     5.3%  927,278 bytes · 8 repos
 Kotlin      █                     3.2%  554,218 bytes · 14 repos
-CSS         █                     2.1%  367,810 bytes · 35 repos
+CSS         █                     2.1%  368,321 bytes · 35 repos
 GDScript    █                     1.7%  288,572 bytes · 3 repos
 PowerShell  █                     1.3%  230,632 bytes · 4 repos
 Swift       █                     0.9%  157,555 bytes · 5 repos
 C#          █                     0.7%  124,239 bytes · 3 repos
-Other       █                     1.1%  195,958 bytes · 12 repos
+Other       █                     1.2%  215,793 bytes · 12 repos
 ```
 <!--END_SECTION:stats-->
 
@@ -124,11 +124,11 @@ Beyond code, I maintain a home server environment running **Unraid** and **Docke
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-- 📦 Pushed to [`enonymous1/openscad-toolkit`](https://github.com/enonymous1/openscad-toolkit) on `main` — Dec 07, 2026
-- 📦 Pushed to [`enonymous1/cs-word-histogram`](https://github.com/enonymous1/cs-word-histogram) on `main` — Dec 06, 2026
+- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Dec 09, 2026
+- 📦 Pushed to [`enonymous1/hhihc-redesign`](https://github.com/enonymous1/hhihc-redesign) on `main` — Dec 08, 2026
+- 🌱 Created branch `main` in [`enonymous1/hhihc-staff`](https://github.com/enonymous1/hhihc-staff) — Dec 08, 2026
 - 📦 Pushed to [`enonymous1/video-optimizer-suite`](https://github.com/enonymous1/video-optimizer-suite) on `main` — Dec 07, 2026
-- 📦 Pushed to [`enonymous1/BitOps`](https://github.com/enonymous1/BitOps) on `main` — Dec 07, 2026
-- 📦 Pushed to [`enonymous1/Peeps-OOP-Demo`](https://github.com/enonymous1/Peeps-OOP-Demo) on `main` — Dec 07, 2026
+- 🌱 Created branch `main` in [`enonymous1/hhihc-redesign`](https://github.com/enonymous1/hhihc-redesign) — Dec 08, 2026
 <!--END_SECTION:activity-->
 
 ---
