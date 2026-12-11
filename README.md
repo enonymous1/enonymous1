@@ -87,27 +87,27 @@ More, in the same spirit: **[photo-stitcher](https://github.com/enonymous1/photo
 
 
 <!--START_SECTION:stats-->
-As of Dec 10, 2026: **106 public repos counted** (3 forks excluded) · **17,744,235 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
+As of Dec 11, 2026: **109 public repos counted** (3 forks excluded) · **20,981,685 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
 
 ```
-▂▅▂▂▂▂▄▄▂▃▄▂▁▃▆▇▅▇▄▅▅▄▃▂▁▄▆█▃▁
-Nov 11 - Dec 10, 2026 · 283 public events · busiest day Dec 08 (25)
+▅▂▂▂▂▄▄▂▃▄▂▁▃▆▇▅▇▄▅▅▄▃▂▁▄▆█▃▂▅
+Nov 12 - Dec 11, 2026 · 300 public events · busiest day Dec 08 (25)
 ```
 
 #### Top languages
 
 ```
-Python      █████████            44.5%  7,891,231 bytes · 57 repos
-JavaScript  ████                 20.9%  3,702,194 bytes · 37 repos
-HTML        ████                 18.3%  3,254,983 bytes · 48 repos
-TypeScript  █                     5.2%  927,278 bytes · 8 repos
-Kotlin      █                     3.1%  554,218 bytes · 14 repos
-CSS         █                     2.2%  397,540 bytes · 36 repos
-GDScript    █                     1.6%  288,572 bytes · 3 repos
-PowerShell  █                     1.3%  230,632 bytes · 4 repos
-Swift       █                     0.9%  157,555 bytes · 5 repos
-C#          █                     0.7%  124,239 bytes · 3 repos
-Other       █                     1.2%  215,793 bytes · 12 repos
+Python      ████████             39.9%  8,363,346 bytes · 60 repos
+HTML        █████                27.2%  5,706,472 bytes · 51 repos
+JavaScript  ████                 18.7%  3,928,220 bytes · 40 repos
+TypeScript  █                     4.4%  927,278 bytes · 8 repos
+Kotlin      █                     2.6%  554,218 bytes · 14 repos
+CSS         █                     2.3%  485,360 bytes · 39 repos
+GDScript    █                     1.4%  288,572 bytes · 3 repos
+PowerShell  █                     1.1%  230,632 bytes · 4 repos
+Swift       █                     0.8%  157,555 bytes · 5 repos
+C#          █                     0.6%  124,239 bytes · 3 repos
+Other       █                     1.0%  215,793 bytes · 12 repos
 ```
 <!--END_SECTION:stats-->
 
@@ -124,11 +124,11 @@ Beyond code, I maintain a home server environment running **Unraid** and **Docke
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-- 📦 Pushed to [`enonymous1/openscad-toolkit`](https://github.com/enonymous1/openscad-toolkit) on `main` — Dec 09, 2026
-- 📦 Pushed to [`enonymous1/video-optimizer-suite`](https://github.com/enonymous1/video-optimizer-suite) on `main` — Dec 09, 2026
-- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Dec 09, 2026
-- 📦 Pushed to [`enonymous1/hhihc-redesign`](https://github.com/enonymous1/hhihc-redesign) on `main` — Dec 08, 2026
-- 🌱 Created branch `main` in [`enonymous1/hhihc-staff`](https://github.com/enonymous1/hhihc-staff) — Dec 08, 2026
+- 📦 Pushed to [`enonymous1/achievement-trackers`](https://github.com/enonymous1/achievement-trackers) on `main` — Dec 11, 2026
+- 📦 Pushed to [`enonymous1/virginia-sales-tax-map`](https://github.com/enonymous1/virginia-sales-tax-map) on `main` — Dec 11, 2026
+- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Dec 11, 2026
+- 🔀 Closed PR [a pull request](https://github.com/enonymous1/achievement-trackers) in [`enonymous1/achievement-trackers`](https://github.com/enonymous1/achievement-trackers) — Dec 11, 2026
+- 🔀 Closed PR [a pull request](https://github.com/enonymous1/achievement-trackers) in [`enonymous1/achievement-trackers`](https://github.com/enonymous1/achievement-trackers) — Dec 11, 2026
 <!--END_SECTION:activity-->
 
 ---
