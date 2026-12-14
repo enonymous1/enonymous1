@@ -87,26 +87,26 @@ More, in the same spirit: **[photo-stitcher](https://github.com/enonymous1/photo
 
 
 <!--START_SECTION:stats-->
-As of Dec 13, 2026: **112 public repos counted** (3 forks excluded) · **22,508,711 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
+As of Dec 14, 2026: **114 public repos counted** (3 forks excluded) · **22,963,570 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
 
 ```
-▁▁▁▁▂▂▂▃▁▁▂▄▄▃▅▃▃▃▃▂▁▁▃▄▅▂▂█▃▁
-Nov 14 - Dec 13, 2026 · 300 public events · busiest day Dec 11 (42)
+▁▁▁▁▁▁▁▁▁▂▄▄▃▅▃▃▃▃▂▁▁▃▄▅▂▂█▄▆▁
+Nov 15 - Dec 14, 2026 · 300 public events · busiest day Dec 11 (43)
 ```
 
 #### Top languages
 
 ```
-Python      ████████             40.3%  9,065,098 bytes · 62 repos
-HTML        █████                25.8%  5,813,830 bytes · 54 repos
-JavaScript  ████                 18.8%  4,229,599 bytes · 43 repos
-TypeScript  █                     5.4%  1,213,240 bytes · 9 repos
-CSS         █                     2.7%  612,180 bytes · 42 repos
-Kotlin      █                     2.5%  554,218 bytes · 14 repos
+Python      ████████             39.6%  9,088,894 bytes · 64 repos
+HTML        █████                25.4%  5,839,958 bytes · 56 repos
+JavaScript  ████                 19.2%  4,405,425 bytes · 45 repos
+TypeScript  █                     6.1%  1,402,754 bytes · 10 repos
+CSS         █                     2.8%  648,526 bytes · 44 repos
+Kotlin      █                     2.4%  554,218 bytes · 14 repos
 GDScript    █                     1.3%  288,572 bytes · 3 repos
-PowerShell  █                     1.0%  231,570 bytes · 4 repos
+PowerShell  █                     1.0%  234,819 bytes · 5 repos
 Swift       █                     0.7%  157,555 bytes · 5 repos
-C#          █                     0.6%  124,239 bytes · 3 repos
+C#          █                     0.5%  124,239 bytes · 3 repos
 Other       █                     1.0%  218,610 bytes · 12 repos
 ```
 <!--END_SECTION:stats-->
@@ -124,11 +124,11 @@ Beyond code, I maintain a home server environment running **Unraid** and **Docke
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-- 📦 Pushed to [`enonymous1/virginia-opportunities-map`](https://github.com/enonymous1/virginia-opportunities-map) on `main` — Dec 13, 2026
-- 📦 Pushed to [`enonymous1/planisphere`](https://github.com/enonymous1/planisphere) on `main` — Dec 13, 2026
-- 📦 Pushed to [`enonymous1/achievement-trackers`](https://github.com/enonymous1/achievement-trackers) on `main` — Dec 11, 2026
+- 📦 Pushed to [`enonymous1/carrier-bill-dashboard`](https://github.com/enonymous1/carrier-bill-dashboard) on `main` — Dec 14, 2026
 - 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Dec 13, 2026
-- 📦 Pushed to [`enonymous1/virginia-sales-tax-map`](https://github.com/enonymous1/virginia-sales-tax-map) on `main` — Dec 11, 2026
+- 🌱 Created branch `main` in [`enonymous1/carrier-bill-dashboard`](https://github.com/enonymous1/carrier-bill-dashboard) — Dec 13, 2026
+- 📦 Pushed to [`enonymous1/virginia-opportunities-map`](https://github.com/enonymous1/virginia-opportunities-map) on `main` — Dec 12, 2026
+- 🌱 Created branch `main` in [`enonymous1/planisphere`](https://github.com/enonymous1/planisphere) — Dec 13, 2026
 <!--END_SECTION:activity-->
 
 ---
