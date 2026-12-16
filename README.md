@@ -87,27 +87,27 @@ More, in the same spirit: **[photo-stitcher](https://github.com/enonymous1/photo
 
 
 <!--START_SECTION:stats-->
-As of Dec 14, 2026: **114 public repos counted** (3 forks excluded) · **22,963,570 bytes of code** across **18 languages**. Shares below are share of code by bytes — not share of repos.
+As of Dec 16, 2026: **118 public repos counted** (5 forks excluded) · **24,562,151 bytes of code** across **20 languages**. Shares below are share of code by bytes — not share of repos.
 
 ```
-▁▁▁▁▁▁▁▁▁▂▄▄▃▅▃▃▃▃▂▁▁▃▄▅▂▂█▄▆▁
-Nov 15 - Dec 14, 2026 · 300 public events · busiest day Dec 11 (43)
+▁▁▁▁▁▁▁▁▁▄▃▅▃▃▃▃▂▁▁▃▄▅▂▂█▄▇▃▃▁
+Nov 17 - Dec 16, 2026 · 300 public events · busiest day Dec 11 (43)
 ```
 
 #### Top languages
 
 ```
-Python      ████████             39.6%  9,088,894 bytes · 64 repos
-HTML        █████                25.4%  5,839,958 bytes · 56 repos
-JavaScript  ████                 19.2%  4,405,425 bytes · 45 repos
-TypeScript  █                     6.1%  1,402,754 bytes · 10 repos
-CSS         █                     2.8%  648,526 bytes · 44 repos
-Kotlin      █                     2.4%  554,218 bytes · 14 repos
-GDScript    █                     1.3%  288,572 bytes · 3 repos
+Python      ████████             42.0%  10,327,211 bytes · 68 repos
+HTML        █████                24.4%  5,990,713 bytes · 60 repos
+JavaScript  ████                 18.2%  4,461,824 bytes · 48 repos
+TypeScript  █                     5.8%  1,414,106 bytes · 10 repos
+CSS         █                     2.8%  680,422 bytes · 47 repos
+Kotlin      █                     2.3%  554,348 bytes · 15 repos
+GDScript    █                     1.2%  288,572 bytes · 3 repos
 PowerShell  █                     1.0%  234,819 bytes · 5 repos
-Swift       █                     0.7%  157,555 bytes · 5 repos
+Swift       █                     0.6%  158,459 bytes · 6 repos
 C#          █                     0.5%  124,239 bytes · 3 repos
-Other       █                     1.0%  218,610 bytes · 12 repos
+Other       █                     1.3%  327,438 bytes · 13 repos
 ```
 <!--END_SECTION:stats-->
 
@@ -125,10 +125,10 @@ Beyond code, I maintain a home server environment running **Unraid** and **Docke
 
 <!--START_SECTION:activity-->
 - 📦 Pushed to [`enonymous1/carrier-bill-dashboard`](https://github.com/enonymous1/carrier-bill-dashboard) on `main` — Dec 14, 2026
-- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Dec 13, 2026
-- 🌱 Created branch `main` in [`enonymous1/carrier-bill-dashboard`](https://github.com/enonymous1/carrier-bill-dashboard) — Dec 13, 2026
-- 📦 Pushed to [`enonymous1/virginia-opportunities-map`](https://github.com/enonymous1/virginia-opportunities-map) on `main` — Dec 12, 2026
-- 🌱 Created branch `main` in [`enonymous1/planisphere`](https://github.com/enonymous1/planisphere) — Dec 13, 2026
+- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Dec 14, 2026
+- 💬 Commented on [feat(bitget): include COIN-FUTURES markets in default fetchMarkets](https://github.com/ccxt/ccxt/pull/31598#issuecomment-7734024844) in [`ccxt/ccxt`](https://github.com/ccxt/ccxt) — Dec 15, 2026
+- 💬 Commented on [feat(bitget): include COIN-FUTURES markets in default fetchMarkets](https://github.com/ccxt/ccxt/pull/31598#issuecomment-7733742940) in [`ccxt/ccxt`](https://github.com/ccxt/ccxt) — Dec 15, 2026
+- 💬 Commented on [feat(bitget): include COIN-FUTURES markets in default fetchMarkets](https://github.com/ccxt/ccxt/pull/31598#issuecomment-7733532776) in [`ccxt/ccxt`](https://github.com/ccxt/ccxt) — Dec 15, 2026
 <!--END_SECTION:activity-->
 
 ---
