@@ -87,27 +87,27 @@ More, in the same spirit: **[photo-stitcher](https://github.com/enonymous1/photo
 
 
 <!--START_SECTION:stats-->
-As of Dec 16, 2026: **118 public repos counted** (5 forks excluded) · **24,579,860 bytes of code** across **20 languages**. Shares below are share of code by bytes — not share of repos.
+As of Dec 17, 2026: **119 public repos counted** (5 forks excluded) · **24,757,107 bytes of code** across **20 languages**. Shares below are share of code by bytes — not share of repos.
 
 ```
-▁▁▁▁▁▁▁▁▁▄▃▅▃▃▃▃▂▁▁▃▄▅▂▂█▄▇▃▃▁
-Nov 17 - Dec 16, 2026 · 300 public events · busiest day Dec 11 (43)
+▁▁▁▁▁▁▁▁▂▃▅▃▃▃▃▂▁▁▃▄▅▂▂█▄▇▃▄▁▁
+Nov 18 - Dec 17, 2026 · 300 public events · busiest day Dec 11 (43)
 ```
 
 #### Top languages
 
 ```
-Python      ████████             42.0%  10,327,857 bytes · 68 repos
-HTML        █████                24.4%  5,990,763 bytes · 60 repos
-JavaScript  ████                 18.2%  4,462,847 bytes · 48 repos
-TypeScript  █                     5.8%  1,414,106 bytes · 10 repos
-CSS         █                     2.8%  680,768 bytes · 47 repos
-Kotlin      █                     2.3%  554,348 bytes · 15 repos
+Python      ████████             42.3%  10,474,362 bytes · 69 repos
+HTML        █████                24.2%  6,002,102 bytes · 61 repos
+JavaScript  ████                 18.1%  4,469,437 bytes · 49 repos
+TypeScript  █                     5.7%  1,414,106 bytes · 10 repos
+CSS         █                     2.8%  693,180 bytes · 48 repos
+Kotlin      █                     2.2%  554,348 bytes · 15 repos
 GDScript    █                     1.2%  288,572 bytes · 3 repos
-PowerShell  █                     1.0%  234,819 bytes · 5 repos
+PowerShell  █                     0.9%  234,819 bytes · 5 repos
 Swift       █                     0.6%  158,459 bytes · 6 repos
 Dart        █                     0.5%  124,434 bytes · 1 repo
-Other       █                     1.4%  342,887 bytes · 16 repos
+Other       █                     1.4%  343,288 bytes · 17 repos
 ```
 <!--END_SECTION:stats-->
 
@@ -124,11 +124,11 @@ Beyond code, I maintain a home server environment running **Unraid** and **Docke
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-- 📦 Pushed to [`enonymous1/thatcrazybeeguy`](https://github.com/enonymous1/thatcrazybeeguy) on `main` — Dec 15, 2026
+- 💬 Commented on [feat(bitget): include COIN-FUTURES markets in default fetchMarkets](https://github.com/ccxt/ccxt/pull/31598#issuecomment-7793275942) in [`ccxt/ccxt`](https://github.com/ccxt/ccxt) — Dec 17, 2026
+- 📦 Pushed to [`enonymous1/gmail-mock-inbox`](https://github.com/enonymous1/gmail-mock-inbox) on `main` — Dec 15, 2026
 - 📦 Pushed to [`enonymous1/gmail-filter-builder`](https://github.com/enonymous1/gmail-filter-builder) on `main` — Dec 15, 2026
-- 📦 Pushed to [`enonymous1/ccxt`](https://github.com/enonymous1/ccxt) on `bitget-coin-futures-markets` — Dec 15, 2026
+- 💬 Commented on [feat(bitget): include COIN-FUTURES markets in default fetchMarkets](https://github.com/ccxt/ccxt/pull/31598#issuecomment-7791766345) in [`ccxt/ccxt`](https://github.com/ccxt/ccxt) — Dec 17, 2026
 - 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Dec 15, 2026
-- 💬 Commented on [Bump the pip group across 1 directory with 4 updates](https://github.com/enonymous1/gmail-forensic-toolkit/pull/1#issuecomment-7755545123) in [`enonymous1/gmail-forensic-toolkit`](https://github.com/enonymous1/gmail-forensic-toolkit) — Dec 16, 2026
 <!--END_SECTION:activity-->
 
 ---
