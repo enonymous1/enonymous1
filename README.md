@@ -87,26 +87,26 @@ More, in the same spirit: **[photo-stitcher](https://github.com/enonymous1/photo
 
 
 <!--START_SECTION:stats-->
-As of Dec 19, 2026: **120 public repos counted** (5 forks excluded) · **24,995,752 bytes of code** across **21 languages**. Shares below are share of code by bytes — not share of repos.
+As of Dec 20, 2026: **120 public repos counted** (5 forks excluded) · **25,122,443 bytes of code** across **21 languages**. Shares below are share of code by bytes — not share of repos.
 
 ```
-▁▁▁▁▁▁▁▂▄▃▃▃▃▂▁▁▃▄▅▂▂█▄▇▃▄▁▂▂▁
-Nov 20 - Dec 19, 2026 · 300 public events · busiest day Dec 11 (43)
+▁▁▁▁▁▁▂▄▃▃▃▃▂▁▁▃▄▅▂▂█▄▇▃▄▁▂▂▂▁
+Nov 21 - Dec 20, 2026 · 300 public events · busiest day Dec 11 (43)
 ```
 
 #### Top languages
 
 ```
-Python      ████████             42.0%  10,492,341 bytes · 69 repos
-HTML        █████                24.2%  6,050,335 bytes · 62 repos
-JavaScript  ████                 17.9%  4,480,670 bytes · 50 repos
-TypeScript  █                     6.0%  1,511,212 bytes · 11 repos
-CSS         █                     2.9%  719,364 bytes · 49 repos
+Python      ████████             41.8%  10,511,312 bytes · 69 repos
+HTML        █████                24.1%  6,046,096 bytes · 62 repos
+JavaScript  ████                 17.6%  4,429,644 bytes · 50 repos
+TypeScript  █                     6.6%  1,670,030 bytes · 12 repos
+CSS         █                     2.9%  723,531 bytes · 49 repos
 Kotlin      █                     2.2%  554,348 bytes · 15 repos
-GDScript    █                     1.2%  288,572 bytes · 3 repos
+GDScript    █                     1.1%  288,572 bytes · 3 repos
 PowerShell  █                     0.9%  234,819 bytes · 5 repos
 Swift       █                     0.6%  158,459 bytes · 6 repos
-OpenSCAD    █                     0.6%  137,612 bytes · 1 repo
+OpenSCAD    █                     0.5%  137,612 bytes · 1 repo
 Other       █                     1.5%  368,020 bytes · 17 repos
 ```
 <!--END_SECTION:stats-->
@@ -124,11 +124,11 @@ Beyond code, I maintain a home server environment running **Unraid** and **Docke
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
+- 🌱 Created branch `main` in [`enonymous1/qr-workbench`](https://github.com/enonymous1/qr-workbench) — Dec 19, 2026
+- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Dec 19, 2026
+- 📦 Pushed to [`enonymous1/openscad-toolkit`](https://github.com/enonymous1/openscad-toolkit) on `main` — Dec 19, 2026
+- 📦 Pushed to [`enonymous1/qr-workbench`](https://github.com/enonymous1/qr-workbench) on `main` — Dec 19, 2026
 - 📦 Pushed to [`enonymous1/ccxt`](https://github.com/enonymous1/ccxt) on `bitget-coin-futures-markets` — Dec 18, 2026
-- 💬 Commented on [docs: pin ccxt browser CDN example to 4.5.98](https://github.com/ccxt/ccxt/pull/31642#issuecomment-7860737594) in [`ccxt/ccxt`](https://github.com/ccxt/ccxt) — Dec 19, 2026
-- 🔀 Opened PR [a pull request](https://github.com/ccxt/ccxt) in [`ccxt/ccxt`](https://github.com/ccxt/ccxt) — Dec 19, 2026
-- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Dec 18, 2026
-- 💬 Commented on [feat(blofin): add spot markets with public routing and private guards](https://github.com/ccxt/ccxt/pull/31641#issuecomment-7856664301) in [`ccxt/ccxt`](https://github.com/ccxt/ccxt) — Dec 18, 2026
 <!--END_SECTION:activity-->
 
 ---
