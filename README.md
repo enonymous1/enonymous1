@@ -87,21 +87,21 @@ More, in the same spirit: **[photo-stitcher](https://github.com/enonymous1/photo
 
 
 <!--START_SECTION:stats-->
-As of Dec 20, 2026: **120 public repos counted** (5 forks excluded) · **25,122,443 bytes of code** across **21 languages**. Shares below are share of code by bytes — not share of repos.
+As of Dec 21, 2026: **120 public repos counted** (5 forks excluded) · **25,126,960 bytes of code** across **21 languages**. Shares below are share of code by bytes — not share of repos.
 
 ```
-▁▁▁▁▁▁▂▄▃▃▃▃▂▁▁▃▄▅▂▂█▄▇▃▄▁▂▂▂▁
-Nov 21 - Dec 20, 2026 · 300 public events · busiest day Dec 11 (43)
+▁▁▁▁▁▁▁▂▂▃▃▂▁▁▃▄▅▂▂█▄▇▃▄▁▂▃▃▄▁
+Nov 22 - Dec 21, 2026 · 300 public events · busiest day Dec 11 (43)
 ```
 
 #### Top languages
 
 ```
-Python      ████████             41.8%  10,511,312 bytes · 69 repos
-HTML        █████                24.1%  6,046,096 bytes · 62 repos
-JavaScript  ████                 17.6%  4,429,644 bytes · 50 repos
-TypeScript  █                     6.6%  1,670,030 bytes · 12 repos
-CSS         █                     2.9%  723,531 bytes · 49 repos
+Python      ████████             41.8%  10,514,240 bytes · 69 repos
+HTML        █████                24.1%  6,046,436 bytes · 62 repos
+JavaScript  ████                 17.6%  4,430,042 bytes · 50 repos
+TypeScript  █                     6.6%  1,670,090 bytes · 12 repos
+CSS         █                     2.9%  724,322 bytes · 49 repos
 Kotlin      █                     2.2%  554,348 bytes · 15 repos
 GDScript    █                     1.1%  288,572 bytes · 3 repos
 PowerShell  █                     0.9%  234,819 bytes · 5 repos
@@ -124,11 +124,11 @@ Beyond code, I maintain a home server environment running **Unraid** and **Docke
 ## 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-- 🌱 Created branch `main` in [`enonymous1/qr-workbench`](https://github.com/enonymous1/qr-workbench) — Dec 19, 2026
-- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Dec 19, 2026
-- 📦 Pushed to [`enonymous1/openscad-toolkit`](https://github.com/enonymous1/openscad-toolkit) on `main` — Dec 19, 2026
-- 📦 Pushed to [`enonymous1/qr-workbench`](https://github.com/enonymous1/qr-workbench) on `main` — Dec 19, 2026
-- 📦 Pushed to [`enonymous1/ccxt`](https://github.com/enonymous1/ccxt) on `bitget-coin-futures-markets` — Dec 18, 2026
+- 📦 Pushed to [`enonymous1/floorplan-studio`](https://github.com/enonymous1/floorplan-studio) on `main` — Dec 20, 2026
+- 📦 Pushed to [`enonymous1/jpl-dev`](https://github.com/enonymous1/jpl-dev) on `main` — Dec 20, 2026
+- 📦 Pushed to [`enonymous1/qr-workbench`](https://github.com/enonymous1/qr-workbench) on `main` — Dec 20, 2026
+- 📦 Pushed to [`enonymous1/ccxt`](https://github.com/enonymous1/ccxt) on `blofin-spot-markets` — Dec 18, 2026
+- 🌱 Created branch `blofin-spot-markets` in [`enonymous1/ccxt`](https://github.com/enonymous1/ccxt) — Dec 18, 2026
 <!--END_SECTION:activity-->
 
 ---
