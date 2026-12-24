@@ -87,11 +87,11 @@ More, in the same spirit: **[photo-stitcher](https://github.com/enonymous1/photo
 
 
 <!--START_SECTION:stats-->
-As of Dec 23, 2026: **120 public repos counted** (5 forks excluded) · **25,153,249 bytes of code** across **21 languages**. Shares below are share of code by bytes — not share of repos.
+As of Dec 24, 2026: **120 public repos counted** (5 forks excluded) · **25,153,249 bytes of code** across **21 languages**. Shares below are share of code by bytes — not share of repos.
 
 ```
-▁▁▁▁▁▁▂▃▃▂▁▁▃▄▅▂▂█▄▇▃▄▁▂▃▃▅▁▁▁
-Nov 24 - Dec 23, 2026 · 300 public events · busiest day Dec 11 (43)
+▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▄▇▁▃▄▅█▁▂▁▁
+Nov 25 - Dec 24, 2026 · 99 public events · busiest day Dec 20 (26)
 ```
 
 #### Top languages
